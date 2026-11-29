@@ -42,12 +42,17 @@ class OdoPlanClient:
         """One car's numbers, the same as on its tiles in OdoPlan."""
         return await self._request("GET", f"/api/cars/{slug}")
 
-    async def add_reading(self, slug: str, km: float, day: date | None = None) -> dict[str, Any]:
+    async def add_reading(
+        self, slug: str, km: float, day: date | None = None, charged_kwh: float | None = None
+    ) -> dict[str, Any]:
         """Enters the odometer, for today unless a day is given.
 
-        Sent again the same day, OdoPlan corrects that day's reading.
+        Sent again the same day, OdoPlan corrects that day's reading. With the
+        wallbox's meter in kWh, OdoPlan works out what was charged at home.
         """
         payload: dict[str, Any] = {"km": km}
+        if charged_kwh is not None:
+            payload["charged_kwh"] = charged_kwh
         if day is not None:
             payload["date"] = day.isoformat()
         return await self._request("POST", f"/api/cars/{slug}/readings", payload)

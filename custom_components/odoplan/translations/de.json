@@ -118,6 +118,10 @@
           "name": "Kilometerstand",
           "description": "Der Stand in km; Teile eines Kilometers fallen weg."
         },
+        "charged_kwh": {
+          "name": "Wallbox-Zähler",
+          "description": "Optional: was die Wallbox insgesamt geladen hat, in kWh. Daraus rechnet OdoPlan, was zu Hause geladen wurde."
+        },
         "date": {
           "name": "Tag",
           "description": "Leer heisst heute."

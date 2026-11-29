@@ -52,6 +52,20 @@ automation:
 
 One reading per day; a new value on the same day corrects it. As in the app, the reading has to fit the others. If you use the `rest_command` from OdoPlan's Automation page so far, this action replaces it.
 
+### Sending the wallbox's meter along
+
+If your wallbox is in Home Assistant too, add its total energy meter (kWh, the sensor that only ever goes up, not the one for the last session):
+
+```yaml
+      - action: odoplan.add_reading
+        data:
+          device_id: YOUR_DEVICE_ID
+          km: "{{ states('sensor.your_car_mileage') }}"
+          charged_kwh: "{{ states('sensor.your_wallbox_total_energy') }}"
+```
+
+OdoPlan turns what the meter went up by into charging sessions at home, at the electricity price set for the car in OdoPlan. If the wallbox has only charged this car since the contract started, set "Wallbox meter at contract start" in OdoPlan (often 0) and everything charged so far counts too.
+
 ## Example dashboard
 
 ```yaml

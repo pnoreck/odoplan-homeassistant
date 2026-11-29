@@ -118,6 +118,10 @@
           "name": "Chilometraggio",
           "description": "Il chilometraggio in km; le frazioni di chilometro vengono ignorate."
         },
+        "charged_kwh": {
+          "name": "Contatore della wallbox",
+          "description": "Facoltativo: quanto ha ricaricato la wallbox in totale, in kWh. OdoPlan ne ricava quanto è stato ricaricato a casa."
+        },
         "date": {
           "name": "Giorno",
           "description": "Oggi se vuoto."

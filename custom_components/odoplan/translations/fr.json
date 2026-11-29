@@ -118,6 +118,10 @@
           "name": "Kilométrage",
           "description": "Le kilométrage en km ; les fractions de kilomètre sont ignorées."
         },
+        "charged_kwh": {
+          "name": "Compteur de la borne",
+          "description": "Facultatif : ce que la borne murale a rechargé au total, en kWh. OdoPlan en déduit ce qui a été rechargé à domicile."
+        },
         "date": {
           "name": "Jour",
           "description": "Aujourd’hui si vide."

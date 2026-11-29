@@ -118,6 +118,10 @@
           "name": "Odometer",
           "description": "The odometer in km; parts of a kilometre are dropped."
         },
+        "charged_kwh": {
+          "name": "Wallbox meter",
+          "description": "Optional: what the wallbox has charged in total, in kWh. OdoPlan works out what was charged at home."
+        },
         "date": {
           "name": "Day",
           "description": "Today if left empty."
