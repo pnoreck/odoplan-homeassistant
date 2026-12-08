@@ -19,6 +19,7 @@ One device per car, with these sensors:
 | Forecast for the contract year | Where you will land at the end of the contract year |
 | Extra kilometres, Extra kilometre cost | What would be too much in the end and what it would cost (the cost only with a price per extra kilometre) |
 | Next contract | The suggested allowance per year |
+| Forecast for the insurance year, Over the insurance declaration, Declared to the insurance, Insurance year end | Only with kilometres declared to the insurance: where its year lands and how far over the declaration in force today |
 | Driven electrically | Plug-in hybrids only |
 | Fuel consumption, Energy per 100 km | From fuel stops and charging sessions |
 

@@ -94,6 +94,18 @@
       "next_contract": {
         "name": "Prossimo contratto"
       },
+      "insurance_projected": {
+        "name": "Previsione anno assicurativo"
+      },
+      "insurance_over": {
+        "name": "Oltre la dichiarazione all’assicurazione"
+      },
+      "insurance_declared": {
+        "name": "Dichiarati all’assicurazione"
+      },
+      "insurance_end": {
+        "name": "Fine anno assicurativo"
+      },
       "electric_share": {
         "name": "Guidato in elettrico"
       },

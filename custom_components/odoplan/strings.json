@@ -94,6 +94,18 @@
       "next_contract": {
         "name": "Next contract"
       },
+      "insurance_projected": {
+        "name": "Forecast for the insurance year"
+      },
+      "insurance_over": {
+        "name": "Over the insurance declaration"
+      },
+      "insurance_declared": {
+        "name": "Declared to the insurance"
+      },
+      "insurance_end": {
+        "name": "Insurance year end"
+      },
       "electric_share": {
         "name": "Driven electrically"
       },

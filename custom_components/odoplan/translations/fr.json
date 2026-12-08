@@ -94,6 +94,18 @@
       "next_contract": {
         "name": "Prochain contrat"
       },
+      "insurance_projected": {
+        "name": "Prévision année d’assurance"
+      },
+      "insurance_over": {
+        "name": "Au-delà de la déclaration d’assurance"
+      },
+      "insurance_declared": {
+        "name": "Déclaré à l’assurance"
+      },
+      "insurance_end": {
+        "name": "Fin de l’année d’assurance"
+      },
       "electric_share": {
         "name": "Roulé en électrique"
       },

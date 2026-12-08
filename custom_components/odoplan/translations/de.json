@@ -94,6 +94,18 @@
       "next_contract": {
         "name": "Nächster Vertrag"
       },
+      "insurance_projected": {
+        "name": "Prognose Versicherungsjahr"
+      },
+      "insurance_over": {
+        "name": "Über der Versicherungsdeklaration"
+      },
+      "insurance_declared": {
+        "name": "Der Versicherung deklariert"
+      },
+      "insurance_end": {
+        "name": "Ende Versicherungsjahr"
+      },
       "electric_share": {
         "name": "Elektrisch gefahren"
       },

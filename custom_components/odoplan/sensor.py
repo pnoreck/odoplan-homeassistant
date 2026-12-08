@@ -69,6 +69,10 @@ def _has_contract(car: Car) -> bool:
     return car.get("contract") is not None
 
 
+def _has_insurance(car: Car) -> bool:
+    return car.get("insurance") is not None
+
+
 SENSORS: tuple[OdoPlanSensorDescription, ...] = (
     _distance("buffer", lambda car: car.get("buffer_km")),
     OdoPlanSensorDescription(
@@ -133,6 +137,17 @@ SENSORS: tuple[OdoPlanSensorDescription, ...] = (
         value_fn=lambda car: _get(car, "excess", "cost"),
     ),
     _distance("next_contract", lambda car: car.get("next_contract_km")),
+    _distance("insurance_projected", lambda car: _get(car, "insurance", "projected_km"), exists_fn=_has_insurance),
+    _distance("insurance_over", lambda car: _get(car, "insurance", "over_km"), exists_fn=_has_insurance),
+    _distance("insurance_declared", lambda car: _get(car, "insurance", "declared_km"), exists_fn=_has_insurance),
+    OdoPlanSensorDescription(
+        key="insurance_end",
+        translation_key="insurance_end",
+        device_class=SensorDeviceClass.DATE,
+        entity_category=EntityCategory.DIAGNOSTIC,
+        value_fn=lambda car: _date(_get(car, "insurance", "end")),
+        exists_fn=_has_insurance,
+    ),
     OdoPlanSensorDescription(
         key="electric_share",
         translation_key="electric_share",
