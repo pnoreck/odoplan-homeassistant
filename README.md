@@ -20,6 +20,8 @@ One device per car, with these sensors:
 | Extra kilometres, Extra kilometre cost | What would be too much in the end and what it would cost (the cost only with a price per extra kilometre) |
 | Next contract | The suggested allowance per year |
 | Forecast for the insurance year, Over the insurance declaration, Declared to the insurance, Insurance year end | Only with kilometres declared to the insurance: where its year lands and how far over the declaration in force today |
+| Next service, Service in, Service status | Only with a service interval: the expected day, the kilometres until then and OK, Soon (30 days or 1,000 km before) or Due |
+| MFK inspection, MFK inspection status | Only with the day of the next MFK inspection (the Swiss vehicle inspection): the day and OK, Soon (30 days before) or Due |
 | Driven electrically | Plug-in hybrids only |
 | Fuel consumption, Energy per 100 km | From fuel stops and charging sessions |
 

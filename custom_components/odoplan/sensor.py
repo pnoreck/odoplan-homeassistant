@@ -73,6 +73,17 @@ def _has_insurance(car: Car) -> bool:
     return car.get("insurance") is not None
 
 
+def _has_service(car: Car) -> bool:
+    return car.get("service") is not None
+
+
+def _has_mfk(car: Car) -> bool:
+    return car.get("mfk") is not None
+
+
+STAGES = ["ok", "soon", "due"]
+
+
 SENSORS: tuple[OdoPlanSensorDescription, ...] = (
     _distance("buffer", lambda car: car.get("buffer_km")),
     OdoPlanSensorDescription(
@@ -147,6 +158,37 @@ SENSORS: tuple[OdoPlanSensorDescription, ...] = (
         entity_category=EntityCategory.DIAGNOSTIC,
         value_fn=lambda car: _date(_get(car, "insurance", "end")),
         exists_fn=_has_insurance,
+    ),
+    OdoPlanSensorDescription(
+        key="service_due",
+        translation_key="service_due",
+        device_class=SensorDeviceClass.DATE,
+        value_fn=lambda car: _date(_get(car, "service", "due_on")),
+        exists_fn=_has_service,
+    ),
+    _distance("service_km_left", lambda car: _get(car, "service", "km_left"), exists_fn=_has_service),
+    OdoPlanSensorDescription(
+        key="service_stage",
+        translation_key="service_stage",
+        device_class=SensorDeviceClass.ENUM,
+        options=STAGES,
+        value_fn=lambda car: _get(car, "service", "stage"),
+        exists_fn=_has_service,
+    ),
+    OdoPlanSensorDescription(
+        key="mfk_due",
+        translation_key="mfk_due",
+        device_class=SensorDeviceClass.DATE,
+        value_fn=lambda car: _date(_get(car, "mfk", "due_on")),
+        exists_fn=_has_mfk,
+    ),
+    OdoPlanSensorDescription(
+        key="mfk_stage",
+        translation_key="mfk_stage",
+        device_class=SensorDeviceClass.ENUM,
+        options=STAGES,
+        value_fn=lambda car: _get(car, "mfk", "stage"),
+        exists_fn=_has_mfk,
     ),
     OdoPlanSensorDescription(
         key="electric_share",

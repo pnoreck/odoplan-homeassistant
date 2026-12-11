@@ -106,6 +106,31 @@
       "insurance_end": {
         "name": "Fin de l’année d’assurance"
       },
+      "service_due": {
+        "name": "Prochain service"
+      },
+      "service_km_left": {
+        "name": "Service dans"
+      },
+      "service_stage": {
+        "name": "État du service",
+        "state": {
+          "ok": "En ordre",
+          "soon": "Bientôt",
+          "due": "Dû"
+        }
+      },
+      "mfk_due": {
+        "name": "Expertise"
+      },
+      "mfk_stage": {
+        "name": "État de l’expertise",
+        "state": {
+          "ok": "En ordre",
+          "soon": "Bientôt",
+          "due": "Dû"
+        }
+      },
       "electric_share": {
         "name": "Roulé en électrique"
       },

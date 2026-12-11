@@ -106,6 +106,31 @@
       "insurance_end": {
         "name": "Fine anno assicurativo"
       },
+      "service_due": {
+        "name": "Prossimo servizio"
+      },
+      "service_km_left": {
+        "name": "Servizio tra"
+      },
+      "service_stage": {
+        "name": "Stato del servizio",
+        "state": {
+          "ok": "In ordine",
+          "soon": "Presto",
+          "due": "Da fare"
+        }
+      },
+      "mfk_due": {
+        "name": "Collaudo"
+      },
+      "mfk_stage": {
+        "name": "Stato del collaudo",
+        "state": {
+          "ok": "In ordine",
+          "soon": "Presto",
+          "due": "Da fare"
+        }
+      },
       "electric_share": {
         "name": "Guidato in elettrico"
       },

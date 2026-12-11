@@ -106,6 +106,31 @@
       "insurance_end": {
         "name": "Ende Versicherungsjahr"
       },
+      "service_due": {
+        "name": "Nächster Service"
+      },
+      "service_km_left": {
+        "name": "Service in"
+      },
+      "service_stage": {
+        "name": "Service-Status",
+        "state": {
+          "ok": "In Ordnung",
+          "soon": "Bald",
+          "due": "Fällig"
+        }
+      },
+      "mfk_due": {
+        "name": "MFK"
+      },
+      "mfk_stage": {
+        "name": "MFK-Status",
+        "state": {
+          "ok": "In Ordnung",
+          "soon": "Bald",
+          "due": "Fällig"
+        }
+      },
       "electric_share": {
         "name": "Elektrisch gefahren"
       },

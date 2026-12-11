@@ -106,6 +106,31 @@
       "insurance_end": {
         "name": "Insurance year end"
       },
+      "service_due": {
+        "name": "Next service"
+      },
+      "service_km_left": {
+        "name": "Service in"
+      },
+      "service_stage": {
+        "name": "Service status",
+        "state": {
+          "ok": "OK",
+          "soon": "Soon",
+          "due": "Due"
+        }
+      },
+      "mfk_due": {
+        "name": "MFK inspection"
+      },
+      "mfk_stage": {
+        "name": "MFK inspection status",
+        "state": {
+          "ok": "OK",
+          "soon": "Soon",
+          "due": "Due"
+        }
+      },
       "electric_share": {
         "name": "Driven electrically"
       },
