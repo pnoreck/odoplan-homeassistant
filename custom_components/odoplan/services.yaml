@@ -28,3 +28,8 @@ add_reading:
       required: false
       selector:
         date:
+    confirm:
+      required: false
+      default: false
+      selector:
+        boolean:

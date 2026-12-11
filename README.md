@@ -53,7 +53,7 @@ automation:
           km: "{{ states('sensor.your_car_mileage') }}"
 ```
 
-One reading per day; a new value on the same day corrects it. As in the app, the reading has to fit the others. If you use the `rest_command` from OdoPlan's Automation page so far, this action replaces it.
+One reading per day; a new value on the same day corrects it. As in the app, the reading has to fit the others. A reading that looks like a typo, more than 1,500 km a day since the one before or far more than the car usually drives, is refused with the reason in Home Assistant's log; if it is right, run the action once more with `confirm: true`. If you use the `rest_command` from OdoPlan's Automation page so far, this action replaces it.
 
 ### Sending the wallbox's meter along
 

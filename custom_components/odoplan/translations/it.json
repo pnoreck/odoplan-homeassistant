@@ -162,6 +162,10 @@
         "date": {
           "name": "Giorno",
           "description": "Oggi se vuoto."
+        },
+        "confirm": {
+          "name": "Conferma",
+          "description": "Salvare comunque una lettura che sembra un errore di battitura, per esempio molti più chilometri del solito."
         }
       }
     }

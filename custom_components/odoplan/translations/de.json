@@ -162,6 +162,10 @@
         "date": {
           "name": "Tag",
           "description": "Leer heisst heute."
+        },
+        "confirm": {
+          "name": "Bestätigen",
+          "description": "Einen Stand, der nach einem Tippfehler aussieht, trotzdem speichern, etwa weit mehr Kilometer als sonst."
         }
       }
     }

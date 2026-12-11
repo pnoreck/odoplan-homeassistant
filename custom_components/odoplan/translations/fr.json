@@ -162,6 +162,10 @@
         "date": {
           "name": "Jour",
           "description": "Aujourd’hui si vide."
+        },
+        "confirm": {
+          "name": "Confirmer",
+          "description": "Enregistrer quand même un relevé qui ressemble à une faute de frappe, par exemple bien plus de kilomètres que d’habitude."
         }
       }
     }

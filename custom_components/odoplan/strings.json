@@ -162,6 +162,10 @@
         "date": {
           "name": "Day",
           "description": "Today if left empty."
+        },
+        "confirm": {
+          "name": "Confirm",
+          "description": "Save a reading that looks like a typo anyway, e.g. far more kilometres than usual."
         }
       }
     }

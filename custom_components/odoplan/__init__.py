@@ -12,7 +12,7 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.typing import ConfigType
 
 from .api import OdoPlanClient, OdoPlanError
-from .const import ATTR_CHARGED_KWH, ATTR_DATE, ATTR_DEVICE_ID, ATTR_KM, DOMAIN, SERVICE_ADD_READING
+from .const import ATTR_CHARGED_KWH, ATTR_CONFIRM, ATTR_DATE, ATTR_DEVICE_ID, ATTR_KM, DOMAIN, SERVICE_ADD_READING
 from .coordinator import OdoPlanConfigEntry, OdoPlanCoordinator
 
 PLATFORMS: list[Platform] = [Platform.SENSOR]
@@ -25,6 +25,7 @@ ADD_READING_SCHEMA = vol.Schema(
         vol.Required(ATTR_KM): vol.All(vol.Coerce(float), vol.Range(min=0)),
         vol.Optional(ATTR_CHARGED_KWH): vol.All(vol.Coerce(float), vol.Range(min=0)),
         vol.Optional(ATTR_DATE): cv.date,
+        vol.Optional(ATTR_CONFIRM, default=False): cv.boolean,
     }
 )
 
@@ -44,7 +45,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
 
         try:
             result = await entry.runtime_data.client.add_reading(
-                slug, call.data[ATTR_KM], call.data.get(ATTR_DATE), call.data.get(ATTR_CHARGED_KWH)
+                slug, call.data[ATTR_KM], call.data.get(ATTR_DATE), call.data.get(ATTR_CHARGED_KWH), call.data[ATTR_CONFIRM]
             )
         except OdoPlanError as err:
             raise ServiceValidationError(

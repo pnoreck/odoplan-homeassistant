@@ -43,18 +43,21 @@ class OdoPlanClient:
         return await self._request("GET", f"/api/cars/{slug}")
 
     async def add_reading(
-        self, slug: str, km: float, day: date | None = None, charged_kwh: float | None = None
+        self, slug: str, km: float, day: date | None = None, charged_kwh: float | None = None, confirm: bool = False
     ) -> dict[str, Any]:
         """Enters the odometer, for today unless a day is given.
 
         Sent again the same day, OdoPlan corrects that day's reading. With the
         wallbox's meter in kWh, OdoPlan works out what was charged at home.
+        A reading that looks like a typo OdoPlan refuses unless confirmed.
         """
         payload: dict[str, Any] = {"km": km}
         if charged_kwh is not None:
             payload["charged_kwh"] = charged_kwh
         if day is not None:
             payload["date"] = day.isoformat()
+        if confirm:
+            payload["confirm"] = True
         return await self._request("POST", f"/api/cars/{slug}/readings", payload)
 
     async def _request(self, method: str, path: str, payload: dict[str, Any] | None = None) -> dict[str, Any]:
